@@ -1,0 +1,49 @@
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+
+.oster-co{
+ width: 100%;
+ height: 100vh;
+ background: #635f5c;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.oster-out{
+ width: 300px;
+ height: 300px;
+ background: radial-gradient(circle at 33% 100%, #fed373 4%, #f15245 30%, #d92e7f 62%, #9b36b7 85%, #515ecf);
+ border-radius: 54px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.oster-inn{
+ width: 230px;
+ height: 230px;
+ border: 20px solid #fff;
+ border-radius: 54px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ position: relative;
+}
+.oster-inner{
+ width: 130px;
+ height: 130px;
+ border: 20px solid #fff;
+ border-radius: 50%;
+}
+.oster-inn::after{
+ content: '';
+ background: #fff;
+ width: 22px;
+ height: 22px;
+ border-radius: 50%;
+ position: absolute;
+ top: 20px;
+ right: 20px;
+}
